@@ -1,5 +1,6 @@
 requires 'Class::Accessor::Lite';
 requires 'DBIx::Sunny';
+requires 'Qudo';
 requires 'SQL::Maker';
 requires 'Workman::Job';
 requires 'Workman::Queue';
@@ -12,6 +13,7 @@ on configure => sub {
 };
 
 on test => sub {
+    requires 'DBD::SQLite';
     requires 'DBI';
     requires 'Test::Builder::Module';
     requires 'Test::More';
