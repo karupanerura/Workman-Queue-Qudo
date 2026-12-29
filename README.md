@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Workman-Queue-Qudo/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Workman-Queue-Qudo/actions)
 # NAME
 
 Workman::Queue::Qudo - Qudo's queue manager for Workman
